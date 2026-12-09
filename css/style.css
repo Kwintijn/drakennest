@@ -195,6 +195,9 @@ section h2::after {
 }
 
 #over-ons h2::before { content: "🌿 "; }
+#onze-missie h2::before { content: "🐉 "; }
+#waar-we-voor-staan h2::before { content: "💚 "; }
+#meedoen h2::before { content: "🤝 "; }
 #contact h2::before { content: "💌 "; }
 #anbi h2::before { content: "📋 "; }
 
@@ -265,6 +268,15 @@ section h3 {
 .anbi-subsection ul {
   padding-left: 0;
   list-style: none;
+}
+
+.anbi-list {
+  padding-left: 1.5rem;
+}
+
+.anbi-list li {
+  margin-bottom: 0.5rem;
+  padding-left: 0.25rem;
 }
 
 .anbi-subsection li {
